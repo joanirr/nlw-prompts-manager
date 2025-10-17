@@ -161,7 +161,7 @@ function copySelected() {
 // Eventos
 elements.btnSave.addEventListener("click", save)
 elements.btnNew.addEventListener("click", newPrompt)
-elements.btnCopy.addEventListener("click", function () {})
+elements.btnCopy.addEventListener("click", copySelected)
 elements.search.addEventListener("input", function (event) {
   renderList(event.target.value)
 })
@@ -213,3 +213,4 @@ function init() {
 
 // Executa a inicialização ao carregar o script
 init()
+
